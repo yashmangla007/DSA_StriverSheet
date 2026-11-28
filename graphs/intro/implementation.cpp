@@ -19,7 +19,7 @@ int main(){
 
     //Using List Method:
     // 0-Based indexing of Vertices:    
-    vector<vector<int>> adjList(n);
+    vector<int> adjList[n];
     for(int i=0; i<m; i++){
         int u, v;
         cin>>u>>v;
